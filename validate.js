@@ -28,5 +28,11 @@ function validateForm(){
         alert("กรุณากรอกข้อมูลให้ครบทุกช่อง");
         return false;
     }
-
+	if(!checkNID()){
+		alert("Invalid value for National ID! (Must be 13 digits and numbers only)");
+		document.getElementById("nid").focus();
+		return false;
+	  }else{
+		 
+	  }
 }
