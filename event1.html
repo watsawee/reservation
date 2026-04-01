@@ -6,8 +6,53 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
-  <script src="validate.js"></script>
-  <script src="priceCal.js"></script>
+  <style>
+    .event-banner {
+      background: linear-gradient(135deg, #1c0e2e 0%, #3b185f 50%, #6b2fa0 100%);
+      color: white;
+      border-radius: 12px;
+      padding: 40px;
+      margin-top: 20px;
+    }
+    .event-badge {
+      background-color: #d946ef;
+      color: white;
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 0.85rem;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+    .event-title {
+      font-size: 2.5rem;
+      font-weight: 900;
+      margin-top: 12px;
+      letter-spacing: -1px;
+    }
+    .info-card {
+      background: #fdf4ff;
+      border-left: 4px solid #d946ef;
+      border-radius: 8px;
+      padding: 18px 20px;
+      margin-bottom: 14px;
+    }
+    .price-tag {
+      background: linear-gradient(135deg, #7e22ce, #d946ef);
+      color: white;
+      padding: 20px 30px;
+      border-radius: 12px;
+      text-align: center;
+    }
+    .price-tag .amount {
+      font-size: 2.5rem;
+      font-weight: 900;
+    }
+    .setlist-item {
+      padding: 10px 0;
+      border-bottom: 1px solid #f0e6ff;
+      color: #4b0082;
+    }
+  </style>
 </head>
 <body>
 
@@ -24,7 +69,106 @@
       <a class="nav-link" href="event2.html">Event#2</a>
     </li>
   </ul>
-  
+
+  <!-- Event Banner -->
+  <div class="event-banner">
+    <span class="event-badge">🎸 INDIE POP LIVE</span>
+    <div class="event-title">beabadoobee</div>
+    <p style="font-size:1.1rem; color:#e9d5ff; margin-top:10px;">
+      Beatopia World Tour — The Filipino-British indie pop sensation brings dreamy bedroom-pop vibes to the stage!
+    </p>
+    <span class="badge bg-light text-dark me-2">Indie Pop</span>
+    <span class="badge bg-warning text-dark me-2">Bedroom Pop</span>
+    <span class="badge bg-info text-dark">Alt-Rock</span>
+  </div>
+
+  <div class="row mt-4">
+    <div class="col-md-8">
+      <h4 class="mb-3">📋 Event Information</h4>
+
+      <div class="info-card">
+        <strong>📅 Date:</strong> Saturday, 12 July 2025
+      </div>
+      <div class="info-card">
+        <strong>🕖 Time:</strong> 19:30 – 22:00 (Doors open at 18:30)
+      </div>
+      <div class="info-card">
+        <strong>📍 Venue:</strong> Moonstar Studio, Bangkok, Thailand
+      </div>
+      <div class="info-card">
+        <strong>🎤 Artist:</strong> beabadoobee — Bea Kristi, Filipino-British Singer-Songwriter
+      </div>
+      <div class="info-card">
+        <strong>🎫 Max tickets per person:</strong> 5 tickets
+      </div>
+
+      <h4 class="mt-4 mb-3">🎶 About the Show</h4>
+      <p>
+        beabadoobee, born Bea Kristi, rose to global fame after her song <em>"Coffee"</em> went viral through TikTok
+        and was sampled by Powfu in <em>"death bed."</em> Known for her hazy, lo-fi aesthetic and emotionally honest lyrics,
+        she brings a stunning live experience blending indie rock energy with dreamy bedroom-pop intimacy.
+      </p>
+      <p><strong>🎵 Featured Setlist:</strong></p>
+      <div class="setlist-item">🎸 Coffee</div>
+      <div class="setlist-item">🎸 Glue Song</div>
+      <div class="setlist-item">🎸 Death Bed (feat. Powfu)</div>
+      <div class="setlist-item">🎸 Talk</div>
+      <div class="setlist-item">🎸  10:36</div>
+      <div class="setlist-item">🎸 Lovesong</div>
+      <div class="setlist-item mb-3">🎸 Ripple</div>
+
+      <div class="mt-3 p-3 rounded" style="background:#fdf4ff; border:1px solid #e9d5ff;">
+        <h6>🌸 About beabadoobee</h6>
+        <p class="mb-0" style="font-size:0.95rem;">
+          Born in Manila and raised in London, beabadoobee started writing songs at 17 with just an acoustic guitar.
+          Her debut album <em>Fake It Flowers</em> (2020) and follow-up <em>Beatopia</em> (2022) received widespread
+          critical acclaim. She has toured with Taylor Swift and headlined festivals worldwide.
+        </p>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <h4 class="mb-3">🎟️ Ticket Price</h4>
+      <div class="price-tag">
+        <div style="font-size:0.95rem; opacity:0.85;">Price per ticket</div>
+        <div class="amount">91.25</div>
+        <div style="font-size:1.1rem;">USD</div>
+      </div>
+
+      <div class="mt-3 p-3 bg-light rounded">
+        <h6>📦 Seat Categories</h6>
+        <div class="d-flex justify-content-between py-1">
+          <span>Front Row (VIP)</span>
+          <span class="fw-bold" style="color:#7e22ce;">$91.25</span>
+        </div>
+        <hr class="my-1">
+        <div class="d-flex justify-content-between py-1">
+          <span>Floor Standing</span>
+          <span class="fw-bold" style="color:#7e22ce;">$70.00</span>
+        </div>
+        <hr class="my-1">
+        <div class="d-flex justify-content-between py-1">
+          <span>General Seated</span>
+          <span class="fw-bold" style="color:#7e22ce;">$55.00</span>
+        </div>
+      </div>
+
+      <div class="mt-3 p-3 bg-warning bg-opacity-10 rounded">
+        <h6>⚠️ Important Note</h6>
+        <ul class="mb-0" style="font-size:0.9rem;">
+          <li>Maximum 5 tickets per booking</li>
+          <li>No refund after purchase</li>
+          <li>Valid ID required at entrance</li>
+        </ul>
+      </div>
+
+      <div class="mt-3">
+        <a href="index.html" class="btn btn-lg w-100 text-white" style="background:linear-gradient(135deg,#7e22ce,#d946ef);">
+          🎫 Book Now
+        </a>
+      </div>
+    </div>
+  </div>
 </div>
 
 </body>
