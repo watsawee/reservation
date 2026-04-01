@@ -67,5 +67,31 @@
 </form><br><br>
 </div>
 
+<div class="modal fade" id="promoModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">🔥 กิจกรรมพิเศษสำหรับชาวเกมเมอร์!</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body text-center">
+        <img src="https://via.placeholder.com/400x200?text=Game+Tournament+2026" class="img-fluid mb-3" alt="Promo">
+        <p>ลงทะเบียนจองตั๋ววันนี้ รับฟรี! Item Code พิเศษในงาน</p>
+        <p class="text-danger">** จำกัดเพียง 100 ท่านแรกเท่านั้น **</p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-primary" data-bs-dismiss="modal">รับทราบ</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  window.addEventListener('load', function() {
+    var myModal = new bootstrap.Modal(document.getElementById('promoModal'));
+    myModal.show();
+  });
+</script>
+
 </body>
 </html>
