@@ -33,6 +33,11 @@ function validateForm(){
 		document.getElementById("nid").focus();
 		return false;
 	  }else{
-		 
+		if(!checkTicketNo()){
+			alert("Invalid value for No.of tickets!! (Must be 1-5 tickets)");
+			document.getElementById("ticknum").focus();
+			return false;
+		  }else{
 	  }
+	}
 }
