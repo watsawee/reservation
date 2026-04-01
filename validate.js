@@ -1,12 +1,12 @@
 function checkNID() {
-  let nid = (document.getElementById("nid").value).trim();
-  if (nid.length != 13) {
-    return false;
-  } else {
-	return true;
+	let nid = (document.getElementById("nid").value).trim();
+	// เช็คความยาว 13 ตัวอักษร และต้องเป็นตัวเลขทั้งหมด
+	if (nid.length != 13 || isNaN(nid)) {
+	  return false;
+	} else {
+	  return true;
+	}
   }
-}
-
 function checkTicketNo() {
   let num = (document.getElementById("ticknum").value).trim();
   if (isNaN(num)) {
