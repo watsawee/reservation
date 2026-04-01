@@ -2,10 +2,15 @@ function checkNID() {
   let nid = (document.getElementById("nid").value).trim();
   if (nid.length != 13) {
     return false;
-  } else {
-	return true;
+  } for (let i = 0; i < nid.length; i++) {
+    if (nid[i] < '0' || nid[i] > '9') {
+      return false;
+    }
   }
+
+  return true;
 }
+
 
 function checkTicketNo() {
   let num = (document.getElementById("ticknum").value).trim();
