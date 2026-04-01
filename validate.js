@@ -19,6 +19,14 @@ function checkTicketNo() {
 
 
 function validateForm(){
+	let nid = document.getElementById("nid").value.trim();
+    let fname = document.getElementById("fname").value.trim();
+    let lname = document.getElementById("lname").value.trim();
+    let ticknum = document.getElementById("ticknum").value.trim();
+   if (nid === "" || fname === "" || lname === "" || ticknum === "") {
+        alert("User จำเป็นต้องกรอกข้อมูลในทุก Fields บนหน้า Tickets booking form"); 
+        return false; 
+    }
 	if(!checkNID()){
 	  alert("Invalid value for National ID!");
 	  document.getElementById("nid").focus();
