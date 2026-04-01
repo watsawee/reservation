@@ -9,7 +9,8 @@ function checkNID() {
 
 function checkTicketNo() {
   let num = (document.getElementById("ticknum").value).trim();
-  if (isNaN(num)) {
+  let n = parseInt(num);
+  if (isNaN(num)|| n < 1 || n > 5 ) {
     return false;
   } else {
 	return true;
@@ -26,10 +27,10 @@ function validateForm(){
 		  alert("Invalid value for No.of tickets!!");
 		  document.getElementById("ticknum").focus();
 		  return false;
-		}else{
-			total = priceCalculate();
+		}
+			
+		let total = priceCalculate();
 			alert("Total price for this booking is "+total+" USD");
 			return false;
 		}
 	}
-}

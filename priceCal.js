@@ -1,9 +1,9 @@
 function priceCalculate() {
-  let ticknum = (document.getElementById("ticknum").value).trim();
+  let ticknum = parseInt(document.getElementById("ticknum").value);
   let selectObj = document.getElementById("event");
-  let eventId = parseInt(selectObj.options[selectObj.selectedIndex].value);
+  let pricePerTicket = parseFloat(selectObj.options[selectObj.selectedIndex].value);
   
-  return 0;
+  return (pricePerTicket * ticknum).toFixed(2);
 }
 
 
