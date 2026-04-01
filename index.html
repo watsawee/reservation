@@ -66,6 +66,36 @@
     <button type="reset" class="btn btn-primary">Reset</button>
 </form><br><br>
 </div>
+<!-- Popup Modal เว่อร์วัง -->
+<div class="modal fade" id="promoModal" tabindex="-1" aria-labelledby="promoModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-lg">
+    <div class="modal-content" style="background: linear-gradient(135deg, #ff4d4d, #ffcc33); color:white; border-radius: 25px; box-shadow: 0 0 30px #ff4d4d;">
+      <div class="modal-header border-0">
+        <h3 class="modal-title" id="promoModalLabel" style="font-weight:bold; font-size:2rem;">🎉 Special Promotion Alert! 🎉</h3>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body text-center">
+        <img src="https://cdn.pixabay.com/photo/2016/03/31/19/00/concert-1293125_1280.jpg" 
+             alt="Promo Image" class="img-fluid rounded mb-3 shadow-lg" style="max-height:300px;">
+        <h4 style="text-shadow: 2px 2px #000;">Get 10% OFF your first ticket booking!</h4>
+        <p style="font-size:1.2rem;">Use code <b>WELCOME10</b> at checkout 🎫</p>
+        <p style="font-size:1rem;">Hurry, this offer is valid only until <b>30 April 2026</b>!</p>
+      </div>
+      <div class="modal-footer justify-content-center border-0">
+        <a href="index.html" class="btn btn-lg btn-success shadow-lg" style="font-weight:bold; font-size:1.2rem;">🚀 Book Now!</a>
+      </div>
+    </div>
+  </div>
+</div>
 
+<script>
+  // Show modal with a small delay for effect
+  window.addEventListener('DOMContentLoaded', (event) => {
+    setTimeout(() => {
+      var promoModal = new bootstrap.Modal(document.getElementById('promoModal'));
+      promoModal.show();
+    }, 500); // delay 0.5 sec
+  });
+</script>
 </body>
 </html>
