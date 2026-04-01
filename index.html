@@ -66,6 +66,26 @@
     <button type="reset" class="btn btn-primary">Reset</button>
 </form><br><br>
 </div>
+<div class="modal fade" id="promoModal" tabindex="-1" aria-labelledby="promoModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="promoModalLabel">Riizing Loud in BKK</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body text-center">
+        <img src="poster.jpg" class="img-fluid" alt="Seminar Poster">
+      </div>
+    </div>
+  </div>
+</div>
 
+<script>
+  // เมื่อหน้าเว็บโหลดเสร็จ ให้แสดง Modal ทันที
+  window.addEventListener('load', function() {
+    var myModal = new bootstrap.Modal(document.getElementById('promoModal'));
+    myModal.show();
+  });
+</script>
 </body>
 </html>
