@@ -38,6 +38,10 @@ function validateForm(){
 			document.getElementById("ticknum").focus();
 			return false;
 		  }else{
-	  }
-	}
+			let total = priceCalculate(); 
+    alert("Total price for this booking is " + total + " USD"); // แสดงผลลัพธ์ราคาสุทธิ
+    return false; 
+  }
 }
+	  }
+	
