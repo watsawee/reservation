@@ -67,5 +67,39 @@
 </form><br><br>
 </div>
 
+<div class="modal fade" id="promoModal" tabindex="-1" aria-labelledby="promoModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content border-0 shadow-lg">
+      <div class="modal-header bg-success text-white">
+        <h5 class="modal-title" id="promoModalLabel"><i class="bi bi-megaphone-fill me-2"></i>Special Promotion!</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body text-center p-4">
+        <img src="https://www.greenday.com/sites/g/files/g2000009511/f/202310/GD_Saviors_PressPhoto_1_0.jpg" class="img-fluid rounded mb-3" alt="Green Day Promo">
+        <h3 class="text-danger fw-bold">Green Day Saviors Tour</h3>
+        <p class="text-secondary">จองตั๋ววันนี้ รับส่วนลดทันที 10% สำหรับโซน Platinum!</p>
+        <div class="p-2 bg-light border dashed">
+          <span class="text-muted">ใช้โค้ด:</span> <strong class="text-dark">GREENDAY2026</strong>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button type="button" class="btn btn-success" data-bs-dismiss="modal">Book Now</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+
+  window.addEventListener('load', function() {
+    var myModal = new bootstrap.Modal(document.getElementById('promoModal'));
+    myModal.show();
+  });
+</script>
+
+</body>
+</html>
+
 </body>
 </html>
