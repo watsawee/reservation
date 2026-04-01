@@ -1,9 +1,10 @@
 function checkNID() {
   let nid = (document.getElementById("nid").value).trim();
-  if (nid.length != 13) {
+  // แก้ไข: เช็คว่าต้องมี 13 หลัก "และ" ต้องเป็นตัวเลขทั้งหมด (ใช้ isNaN เช็ค)
+  if (nid.length !== 13 || isNaN(nid)) {
     return false;
   } else {
-	return true;
+    return true;
   }
 }
 
