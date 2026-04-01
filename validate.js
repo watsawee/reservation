@@ -7,14 +7,15 @@ function checkNID() {
 	  return true;
 	}
   }
-function checkTicketNo() {
-  let num = (document.getElementById("ticknum").value).trim();
-  if (isNaN(num)) {
-    return false;
-  } else {
-	return true;
+  function checkTicketNo() {
+	let num = (document.getElementById("ticknum").value).trim();
+	// เช็คว่าเป็นตัวเลข และอยู่ระหว่าง 1 ถึง 5
+	if (isNaN(num) || num < 1 || num > 5 || num === "") {
+	  return false;
+	} else {
+	  return true;
+	}
   }
-}
 
 function validateForm(){
 	if(!checkNID()){
