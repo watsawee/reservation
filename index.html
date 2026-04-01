@@ -28,7 +28,7 @@
   <form action="#" method="post" onsubmit="return validateForm()">
     <div class="mb-3 mt-3">
         <label for="nid" class="form-label">National ID<span style="color:red">*</span></label>
-        <input type="text" class="form-control" id="nid" name="nid"/>
+        <input type="text" class="form-control" id="nid" name="nid" />
     </div>
     <div class="mb-3 mt-3">
         <label for="fname" class="form-label">First Name<span style="color:red">*</span></label>
@@ -45,7 +45,7 @@
     </div>
     <div class="mb-3 mt-3">
         <label for="event" class="form-label">Event<span style="color:red">*</span></label>
-        <select class="form-select" id="event" name="event">
+        <select class="form-select" id="event" name="event" >
 		  <option value="1">Alicia Keys World Tour (91.25 USD)</option>
 		  <option value="2">Justin Bieber Justice World Tour (79.88 USD)</option>
 		  <option value="3">Dua Lipa Future Nostalgia Tour (83.12 USD)</option>
@@ -54,7 +54,7 @@
     </div>
 	<div class="mb-3 mt-3">
         <label for="ticknum" class="form-label">Number of tickets (max 5 tickets) <span style="color:red">*</span></label>
-        <input type="text" class="form-control" id="ticknum" name="ticknum"/>
+        <input type="text" class="form-control" id="ticknum" name="ticknum" />
     </div>
 	<div class="mb-3 mt-3">
         <label class="form-label">Collection method<span style="color:red">*</span></label>&nbsp;&nbsp;
@@ -66,6 +66,26 @@
     <button type="reset" class="btn btn-primary">Reset</button>
 </form><br><br>
 </div>
+<div class="modal fade" id="promoModal" tabindex="-1" aria-labelledby="promoModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="promoModalLabel">RIIZING FANCON TOUR</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body text-center">
+        <img src="poster.jpg" class="img-fluid" alt="Concert Poster">
+      </div>
+    </div>
+  </div>
+</div>
 
+<script>
+  // เมื่อหน้าเว็บโหลดเสร็จ ให้แสดง Modal ทันที
+  window.addEventListener('load', function() {
+    var myModal = new bootstrap.Modal(document.getElementById('promoModal'));
+    myModal.show();
+  });
+</script>
 </body>
 </html>
