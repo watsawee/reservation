@@ -10,61 +10,62 @@
   <script src="priceCal.js"></script>
 </head>
 <body>
+  <div class="container mt-3">
+    <h2>Online Reservation System</h2><br>
+    <ul class="nav nav-tabs">
+      <li class="nav-item">
+        <a class="nav-link" href="index.html">Tickets booking</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link " href="event1.html">Event#1</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link active" href="event2.html">Event#2</a>
+      </li>
+    </ul>
+  </div>
 
-<div class="container mt-3">
-  <h2>Online Reservation System</h2><br>
-  <ul class="nav nav-tabs">
-    <li class="nav-item">
-      <a class="nav-link" href="index.html">Tickets booking</a>
-    </li>
-    <li class="nav-item">
-      <a class="nav-link active" href="event1.html">Event#1</a>
-    </li>
-    <li class="nav-item">
-      <a class="nav-link" href="event2.html">Event#2</a>
-    </li>
-  </ul>
-  <form action="#" method="post" onsubmit="return validateForm()">
-    <div class="mb-3 mt-3">
-        <label for="nid" class="form-label">National ID<span style="color:red">*</span></label>
-        <input type="text" class="form-control" id="nid" name="nid" />
+  <div class="container mt-5">
+    <div class="card shadow-lg" style="max-width: 600px; margin: auto; border-radius: 15px;">
+      <div class="card-header bg-primary text-white text-center" style="border-radius: 15px 15px 0 0;">
+        <h3 class="mb-0">Concert Details</h3>
+      </div>
+      
+      <div class="card-body p-4">
+        <h2 class="card-title text-center mb-4" style="color: #2c3e50; font-weight: bold;">
+          Justin Bieber Justice World Tour
+        </h2>
+        
+        <ul class="list-group list-group-flush">
+          <li class="list-group-item d-flex justify-content-between align-items-center">
+            <strong>Ticket Price:</strong>
+            <span class="badge bg-success rounded-pill fs-6">79.88 USD</span>
+          </li>
+          
+          <li class="list-group-item">
+            <strong>Booking Limit:</strong> Maximum 5 tickets per person
+          </li>
+          
+          <li class="list-group-item">
+            <strong>Verification:</strong> 13-digit National ID required
+          </li>
+          
+          <li class="list-group-item">
+            <strong>Delivery:</strong> E-Tickets or Ticket Vending Machine
+          </li>
+        </ul>
+  
+        <div class="d-grid gap-2 mt-4">
+          <a href="index.html" class="btn btn-primary btn-lg shadow">Book Now</a>
+          <a href="index.html" class="btn btn-outline-secondary">Back to Home</a>
+        </div>
+      </div>
+      
+      <div class="card-footer text-muted text-center italic">
+        Online Reservation System v1.0
+      </div>
     </div>
-    <div class="mb-3 mt-3">
-        <label for="fname" class="form-label">First Name.<span style="color:red">*</span></label>
-        <input type="text" class="form-control" id="fname" name="fname"/>
-    </div>
-    <div class="mb-3 mt-3">
-        <label for="lname" class="form-label">Last Name.<span style="color:red">*</span></label>
-        <input type="text" class="form-control" id="lname" name="lname"/>
-    </div>
-    <div class="mb-3 mt-3">
-        <label class="form-label">Gender<span style="color:red">*</span></label>&nbsp;&nbsp;
-        <input type="radio" class="form-check-input" id="gender1" name="genderRad" value="1" checked>&nbsp; Male &nbsp;&nbsp;
-		<input type="radio" class="form-check-input" id="gender2" name="genderRad" value="2">&nbsp; Female
-    </div>
-    <div class="mb-3 mt-3">
-        <label for="event" class="form-label">Event<span style="color:red">*</span></label>
-        <select class="form-select" id="event" name="event" >
-		  <option value="1">Alicia Keys World Tour (91.25 USD)</option>
-		  <option value="2">Justin Bieber Justice World Tour (79.88 USD)</option>
-		  <option value="3">Dua Lipa Future Nostalgia Tour (83.12 USD)</option>
-		  <option value="4">Lisa Lalisa Manoban Blackpink Live performance (100 USD)</option>
-		</select>
-    </div>
-	<div class="mb-3 mt-3">
-        <label for="ticknum" class="form-label">Number of tickets (max 5 tickets) <span style="color:red">*</span></label>
-        <input type="text" class="form-control" id="ticknum" name="ticknum" />
-    </div>
-	<div class="mb-3 mt-3">
-        <label class="form-label">Collection method<span style="color:red">*</span></label>&nbsp;&nbsp;
-        <input type="radio" class="form-check-input" id="collectRad1" name="collectRad" value="1" checked>&nbsp; E-Tickets &nbsp;&nbsp;
-		<input type="radio" class="form-check-input" id="collectRad2" name="collectRad" value="2">&nbsp; Ticket vending machine
-    </div>
-	
-    <button type="submit" class="btn btn-primary">Book</button>
-    <button type="reset" class="btn btn-primary">Reset</button>
-</form><br><br>
-</div>
+  </div>
 
 </body>
 </html>
