@@ -1,18 +1,21 @@
 function checkNID() {
   let nid = (document.getElementById("nid").value).trim();
-  if (nid.length != 13) {
+  // แก้ไข: เช็คว่าต้องมี 13 หลัก "และ" ต้องเป็นตัวเลขทั้งหมด (ใช้ isNaN เช็ค)
+  if (nid.length !== 13 || isNaN(nid)) {
     return false;
   } else {
-	return true;
+    return true;
   }
 }
 
 function checkTicketNo() {
   let num = (document.getElementById("ticknum").value).trim();
-  if (isNaN(num)) {
+  // แก้ไข: เช็คว่าเป็นตัวเลขหรือไม่ และต้องอยู่ระหว่าง 1 ถึง 5 เท่านั้น
+  let ticketCount = parseInt(num);
+  if (isNaN(ticketCount) || ticketCount < 1 || ticketCount > 5) {
     return false;
   } else {
-	return true;
+    return true;
   }
 }
 
