@@ -16,20 +16,20 @@ function checkTicketNo() {
   }
 }
 
-function validateForm(){
-	if(!checkNID()){
-	  alert("Invalid value for National ID!");
-	  document.getElementById("nid").focus();
-	  return false;
-	}else{
-		if(!checkTicketNo()){
-		  alert("Invalid value for No.of tickets!!");
-		  document.getElementById("ticknum").focus();
-		  return false;
-		}else{
-			total = priceCalculate();
-			alert("Total price for this booking is "+total+" USD");
-			return false;
-		}
-	}
+function validateForm() {
+    let ticknum = document.getElementById("ticknum").value;
+    
+    let eventSelect = document.getElementById("event").value;
+    let price = 0;
+    
+    if(eventSelect == "1") price = 91.25;
+    else if(eventSelect == "2") price = 79.88;
+    else if(eventSelect == "3") price = 83.12;
+    else if(eventSelect == "4") price = 100.00;
+
+    let total = ticknum * price;
+    
+    alert("การจองสำเร็จ!\nจำนวนตั๋ว: " + ticknum + " ใบ\nยอดรวมที่ต้องชำระ: " + total.toFixed(2) + " USD");
+    
+    return false; 
 }
