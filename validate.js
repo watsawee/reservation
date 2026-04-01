@@ -13,13 +13,10 @@ function checkNID() {
 
 
 function checkTicketNo() {
-  let num = (document.getElementById("ticknum").value).trim();
-  if (isNaN(num)) {
-    return false;
-  } else {
-	return true;
-  }
+  let num = parseInt((document.getElementById("ticknum").value).trim());
+  return !isNaN(num) && num >= 1 && num <= 5; 
 }
+
 
 function validateForm(){
 	if(!checkNID()){
