@@ -15,6 +15,9 @@ function checkTicketNo() {
 	return true;
   }
 }
+function showPopup() {
+  alert("🔥 Special Promotion! Get ready for NCT events!");
+}
 
 function validateForm(){
 	if(!checkNID()){
