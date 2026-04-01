@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Online Reservation System</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+  <style>
+    .event-banner {
+      background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 50%, #2d2d2d 100%);
+      color: white;
+      border-radius: 12px;
+      padding: 40px;
+      margin-top: 20px;
+      border: 1px solid #444;
+    }
+    .event-badge {
+      background-color: #6366f1;
+      color: white;
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 0.85rem;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+    .event-title {
+      font-size: 2.8rem;
+      font-weight: 900;
+      margin-top: 12px;
+      letter-spacing: -1px;
+      color: #e2e8f0;
+    }
+    .info-card {
+      background: #f8fafc;
+      border-left: 4px solid #6366f1;
+      border-radius: 8px;
+      padding: 18px 20px;
+      margin-bottom: 14px;
+    }
+    .price-tag {
+      background: linear-gradient(135deg, #312e81, #6366f1);
+      color: white;
+      padding: 20px 30px;
+      border-radius: 12px;
+      text-align: center;
+    }
+    .price-tag .amount {
+      font-size: 2.5rem;
+      font-weight: 900;
+    }
+    .setlist-item {
+      padding: 10px 0;
+      border-bottom: 1px solid #e8eaf6;
+      color: #312e81;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container mt-3">
+  <h2>Online Reservation System</h2><br>
+  <ul class="nav nav-tabs">
+    <li class="nav-item">
+      <a class="nav-link" href="index.html">Tickets booking</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link" href="event1.html">Event#1</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link active" href="event2.html">Event#2</a>
+    </li>
+  </ul>
+
+  <!-- Event Banner -->
+  <div class="event-banner">
+    <span class="event-badge">🌙 DREAM POP LIVE</span>
+    <div class="event-title">sombr</div>
+    <p style="font-size:1.1rem; color:#94a3b8; margin-top:10px;">
+      The Dark Horse Tour — UK indie-pop duo brings their brooding, atmospheric sound to Southeast Asia for the first time.
+    </p>
+    <span class="badge me-2" style="background:#6366f1;">Indie Pop</span>
+    <span class="badge me-2" style="background:#818cf8;">Dream Pop</span>
+    <span class="badge" style="background:#4f46e5;">Alt-Pop</span>
+  </div>
+
+  <div class="row mt-4">
+    <div class="col-md-8">
+      <h4 class="mb-3">📋 Event Information</h4>
+
+      <div class="info-card">
+        <strong>📅 Date:</strong> Friday, 22 August 2025
+      </div>
+      <div class="info-card">
+        <strong>🕖 Time:</strong> 20:00 – 22:30 (Doors open at 19:00)
+      </div>
+      <div class="info-card">
+        <strong>📍 Venue:</strong> NIST Hall, Bangkok, Thailand
+      </div>
+      <div class="info-card">
+        <strong>🎤 Artist:</strong> sombr — UK Dream Pop Duo (Charlie &amp; Josh)
+      </div>
+      <div class="info-card">
+        <strong>🎫 Max tickets per person:</strong> 5 tickets
+      </div>
+
+      <h4 class="mt-4 mb-3">🎶 About the Show</h4>
+      <p>
+        sombr is a UK-based indie-pop duo formed by Charlie and Josh. Known for their moody, atmospheric productions
+        and emotionally raw lyrics, their debut single <em>"A Little Bit Yours"</em> became a viral sensation accumulating
+        over <strong>200 million streams</strong> on Spotify. Their music is characterized by lush soundscapes,
+        haunting melodies, and intimate storytelling.
+      </p>
+      <p><strong>🎵 Featured Setlist:</strong></p>
+      <div class="setlist-item">🎵 A Little Bit Yours</div>
+      <div class="setlist-item">🎵 Drunk Dialling</div>
+      <div class="setlist-item">🎵 Dark Horse</div>
+      <div class="setlist-item">🎵 Heavy</div>
+      <div class="setlist-item">🎵 Nighttime Friends</div>
+      <div class="setlist-item">🎵 Half a Heart</div>
+      <div class="setlist-item mb-3">🎵 Still (Acoustic)</div>
+
+      <div class="mt-3 p-3 rounded" style="background:#f0f4ff; border:1px solid #c7d2fe;">
+        <h6>🌙 About sombr</h6>
+        <p class="mb-0" style="font-size:0.95rem;">
+          Formed in London, sombr burst onto the scene in 2021 with a sound that blends indie pop with dream pop
+          and ambient elements. Their debut EP <em>Heavy</em> was met with widespread praise from critics and fans alike.
+          The duo is known for their captivating live performances filled with swirling lights and evocative atmosphere.
+        </p>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <h4 class="mb-3">🎟️ Ticket Price</h4>
+      <div class="price-tag">
+        <div style="font-size:0.95rem; opacity:0.85;">Price per ticket</div>
+        <div class="amount">79.88</div>
+        <div style="font-size:1.1rem;">USD</div>
+      </div>
+
+      <div class="mt-3 p-3 bg-light rounded">
+        <h6>📦 Seat Categories</h6>
+        <div class="d-flex justify-content-between py-1">
+          <span>Front Row (VIP)</span>
+          <span class="fw-bold" style="color:#4f46e5;">$79.88</span>
+        </div>
+        <hr class="my-1">
+        <div class="d-flex justify-content-between py-1">
+          <span>Floor Standing</span>
+          <span class="fw-bold" style="color:#4f46e5;">$65.00</span>
+        </div>
+        <hr class="my-1">
+        <div class="d-flex justify-content-between py-1">
+          <span>General Seated</span>
+          <span class="fw-bold" style="color:#4f46e5;">$50.00</span>
+        </div>
+      </div>
+
+      <div class="mt-3 p-3 rounded" style="background:#f0f4ff; border:1px solid #c7d2fe;">
+        <h6>✨ VIP Package Includes</h6>
+        <ul class="mb-0" style="font-size:0.9rem;">
+          <li>Priority entry &amp; merch bundle</li>
+          <li>Exclusive signed poster</li>
+          <li>Early access soundcheck view</li>
+          <li>Meet &amp; greet opportunity</li>
+        </ul>
+      </div>
+
+      <div class="mt-3 p-3 bg-warning bg-opacity-10 rounded">
+        <h6>⚠️ Important Note</h6>
+        <ul class="mb-0" style="font-size:0.9rem;">
+          <li>Maximum 5 tickets per booking</li>
+          <li>No refund after purchase</li>
+          <li>Valid ID required at entrance</li>
+        </ul>
+      </div>
+
+      <div class="mt-3">
+        <a href="index.html" class="btn btn-lg w-100 text-white" style="background:linear-gradient(135deg,#312e81,#6366f1);">
+          🎫 Book Now
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
