@@ -10,10 +10,12 @@ function checkNID() {
 
 function checkTicketNo() {
   let num = (document.getElementById("ticknum").value).trim();
-  if (isNaN(num)) {
+  // แก้ไข: เช็คว่าเป็นตัวเลขหรือไม่ และต้องอยู่ระหว่าง 1 ถึง 5 เท่านั้น
+  let ticketCount = parseInt(num);
+  if (isNaN(ticketCount) || ticketCount < 1 || ticketCount > 5) {
     return false;
   } else {
-	return true;
+    return true;
   }
 }
 
