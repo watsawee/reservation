@@ -13,6 +13,7 @@
 
 <div class="container mt-3">
   <h2>Online Reservation System</h2><br>
+  
   <ul class="nav nav-tabs">
     <li class="nav-item">
       <a class="nav-link active" href="index.html">Tickets booking</a>
@@ -41,31 +42,56 @@
     <div class="mb-3 mt-3">
         <label class="form-label">Gender<span style="color:red">*</span></label>&nbsp;&nbsp;
         <input type="radio" class="form-check-input" id="gender1" name="genderRad" value="1" checked>&nbsp; Male &nbsp;&nbsp;
-		<input type="radio" class="form-check-input" id="gender2" name="genderRad" value="2">&nbsp; Female
+        <input type="radio" class="form-check-input" id="gender2" name="genderRad" value="2">&nbsp; Female
     </div>
     <div class="mb-3 mt-3">
         <label for="event" class="form-label">Event<span style="color:red">*</span></label>
         <select class="form-select" id="event" name="event">
-		  <option value="1">Alicia Keys World Tour (91.25 USD)</option>
-		  <option value="2">Justin Bieber Justice World Tour (79.88 USD)</option>
-		  <option value="3">Dua Lipa Future Nostalgia Tour (83.12 USD)</option>
-		  <option value="4">Lisa Lalisa Manoban Blackpink Live performance (100 USD)</option>
-		</select>
+          <option value="91.25">Alicia Keys World Tour (91.25 USD)</option>
+          <option value="79.88">Justin Bieber Justice World Tour (79.88 USD)</option>
+          <option value="83.12">Dua Lipa Future Nostalgia Tour (83.12 USD)</option>
+          <option value="100">Lisa Lalisa Manoban Blackpink Live performance (100 USD)</option>
+        </select>
     </div>
-	<div class="mb-3 mt-3">
+    <div class="mb-3 mt-3">
         <label for="ticknum" class="form-label">Number of tickets (max 5 tickets) <span style="color:red">*</span></label>
         <input type="text" class="form-control" id="ticknum" name="ticknum"/>
     </div>
-	<div class="mb-3 mt-3">
+    <div class="mb-3 mt-3">
         <label class="form-label">Collection method<span style="color:red">*</span></label>&nbsp;&nbsp;
         <input type="radio" class="form-check-input" id="collectRad1" name="collectRad" value="1" checked>&nbsp; E-Tickets &nbsp;&nbsp;
-		<input type="radio" class="form-check-input" id="collectRad2" name="collectRad" value="2">&nbsp; Ticket vending machine
+        <input type="radio" class="form-check-input" id="collectRad2" name="collectRad" value="2">&nbsp; Ticket vending machine
     </div>
-	
+  
     <button type="submit" class="btn btn-primary">Book</button>
     <button type="reset" class="btn btn-primary">Reset</button>
-</form><br><br>
+  </form><br><br>
 </div>
+
+<div class="modal fade" id="promoModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header border-0">
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body text-center py-5">
+        <h2 class="text-danger fw-bold mb-3">🔥 Special Offer! 🔥</h2>
+        <h1 class="display-5 fw-bold mb-4">Buy today get discount up to 20%</h1>
+        <p class="lead">Don't miss out! Book your tickets now and get the best price.</p>
+      </div>
+      <div class="modal-footer border-0 justify-content-center pb-4">
+        <button type="button" class="btn btn-primary btn-lg px-5" data-bs-dismiss="modal">Book Now!</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  window.onload = function() {
+    var myModal = new bootstrap.Modal(document.getElementById('promoModal'));
+    myModal.show();
+  };
+</script>
 
 </body>
 </html>
