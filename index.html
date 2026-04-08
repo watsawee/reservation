@@ -28,15 +28,15 @@
   <form action="#" method="post" onsubmit="return validateForm()">
     <div class="mb-3 mt-3">
         <label for="nid" class="form-label">National ID<span style="color:red">*</span></label>
-        <input type="text" class="form-control" id="nid" name="nid"/>
+        <input type="text" class="form-control" id="nid" name="nid" maxlength="13" pattern="\d{13}"required>
     </div>
     <div class="mb-3 mt-3">
         <label for="fname" class="form-label">First Name<span style="color:red">*</span></label>
-        <input type="text" class="form-control" id="fname" name="fname"/>
+        <input type="text" class="form-control" id="fname" name="fname" required>
     </div>
     <div class="mb-3 mt-3">
         <label for="lname" class="form-label">Last Name<span style="color:red">*</span></label>
-        <input type="text" class="form-control" id="lname" name="lname"/>
+        <input type="text" class="form-control" id="lname" name="lname" required>
     </div>
     <div class="mb-3 mt-3">
         <label class="form-label">Gender<span style="color:red">*</span></label>&nbsp;&nbsp;
@@ -46,15 +46,13 @@
     <div class="mb-3 mt-3">
         <label for="event" class="form-label">Event<span style="color:red">*</span></label>
         <select class="form-select" id="event" name="event">
-		  <option value="1">Alicia Keys World Tour (91.25 USD)</option>
-		  <option value="2">Justin Bieber Justice World Tour (79.88 USD)</option>
-		  <option value="3">Dua Lipa Future Nostalgia Tour (83.12 USD)</option>
-		  <option value="4">Lisa Lalisa Manoban Blackpink Live performance (100 USD)</option>
+          <option value="1" data-price="200">Freshshy_ScinceNEXTGEN(200 THB)</option>
+          <option value="2" data-price="2000">Jeff Satur Concent(2,000 THB)</option>
 		</select>
     </div>
 	<div class="mb-3 mt-3">
         <label for="ticknum" class="form-label">Number of tickets (max 5 tickets) <span style="color:red">*</span></label>
-        <input type="text" class="form-control" id="ticknum" name="ticknum"/>
+        <input type="number" class="form-control" id="ticknum" name="ticknum" min="1" max="5" required>
     </div>
 	<div class="mb-3 mt-3">
         <label class="form-label">Collection method<span style="color:red">*</span></label>&nbsp;&nbsp;
